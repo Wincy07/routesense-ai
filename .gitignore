@@ -1,0 +1,18 @@
+﻿# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Build output
+dist/
+build/
+
+# Environment & local fallback store
+.env
+backend/.env
+data/local_store.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db

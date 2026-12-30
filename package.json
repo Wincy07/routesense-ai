@@ -1,0 +1,13 @@
+{
+  "name": "routesense-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RouteSense AI — Uncertainty-Aware Urban Route Planner (Team CODE NOVA)",
+  "scripts": {
+    "start": "node run-all.js",
+    "dev": "node run-all.js",
+    "backend": "npm.cmd --prefix backend start",
+    "frontend": "npm.cmd --prefix frontend run dev",
+    "train": "C:\\Users\\wincy\\AppData\\Local\\Programs\\Python\\Python314\\python.exe ml-service/train.py"
+  }
+}

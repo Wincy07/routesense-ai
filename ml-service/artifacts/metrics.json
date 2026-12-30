@@ -1,0 +1,488 @@
+{
+  "modelName": "NumPy RandomForestRegressor",
+  "nEstimators": 45,
+  "trainingSamples": 3200,
+  "testSamples": 800,
+  "trainedAt": "2026-12-30T13:56:24.303938+00:00",
+  "features": [
+    "distance_km",
+    "base_eta_min",
+    "hour_of_day",
+    "is_weekend",
+    "traffic_level",
+    "weather_code",
+    "rainfall_mm_h",
+    "visibility_km",
+    "incident_count",
+    "incident_severity",
+    "road_type",
+    "junction_density",
+    "historical_volatility"
+  ],
+  "randomForest": {
+    "mae": 5.81,
+    "rmse": 10.31,
+    "r2": 0.9463,
+    "mapePct": 11.8,
+    "within5MinPct": 64.0,
+    "within10MinPct": 84.0
+  },
+  "baselineEta": {
+    "mae": 21.41,
+    "rmse": 35.38,
+    "r2": 0.3674,
+    "mapePct": 31.0,
+    "within5MinPct": 28.5,
+    "within10MinPct": 44.9
+  },
+  "maeImprovementPct": 72.9,
+  "residualStdFloor": 1.11,
+  "residualStdRatio": 0.308,
+  "avgTreeUncertaintyMin": 8.01,
+  "featureImportances": [
+    {
+      "feature": "base_eta_min",
+      "importance": 0.2881
+    },
+    {
+      "feature": "traffic_level",
+      "importance": 0.2299
+    },
+    {
+      "feature": "rainfall_mm_h",
+      "importance": 0.1282
+    },
+    {
+      "feature": "distance_km",
+      "importance": 0.0905
+    },
+    {
+      "feature": "visibility_km",
+      "importance": 0.0675
+    },
+    {
+      "feature": "weather_code",
+      "importance": 0.0651
+    },
+    {
+      "feature": "junction_density",
+      "importance": 0.0462
+    },
+    {
+      "feature": "road_type",
+      "importance": 0.0284
+    },
+    {
+      "feature": "incident_severity",
+      "importance": 0.0185
+    },
+    {
+      "feature": "historical_volatility",
+      "importance": 0.013
+    },
+    {
+      "feature": "incident_count",
+      "importance": 0.0121
+    },
+    {
+      "feature": "hour_of_day",
+      "importance": 0.0112
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.0012
+    }
+  ],
+  "scenarioBreakdown": [
+    {
+      "scenario": "Normal Traffic",
+      "samples": 249,
+      "rfMae": 2.47,
+      "baselineMae": 6.11,
+      "improvementPct": 59.6
+    },
+    {
+      "scenario": "Peak Congestion",
+      "samples": 199,
+      "rfMae": 11.01,
+      "baselineMae": 43.99,
+      "improvementPct": 75.0
+    },
+    {
+      "scenario": "Rainy Weather",
+      "samples": 124,
+      "rfMae": 13.39,
+      "baselineMae": 47.39,
+      "improvementPct": 71.7
+    },
+    {
+      "scenario": "Active Incidents",
+      "samples": 218,
+      "rfMae": 8.28,
+      "baselineMae": 32.05,
+      "improvementPct": 74.2
+    }
+  ],
+  "validationSamples": [
+    {
+      "actual": 40.2,
+      "predicted": 35.1,
+      "baseline": 25.8,
+      "trafficLevel": 0.19
+    },
+    {
+      "actual": 68.3,
+      "predicted": 67.9,
+      "baseline": 52.3,
+      "trafficLevel": 0.32
+    },
+    {
+      "actual": 199.3,
+      "predicted": 171.8,
+      "baseline": 86.6,
+      "trafficLevel": 1.0
+    },
+    {
+      "actual": 38.5,
+      "predicted": 37.7,
+      "baseline": 31.4,
+      "trafficLevel": 0.38
+    },
+    {
+      "actual": 38.1,
+      "predicted": 38.3,
+      "baseline": 21.9,
+      "trafficLevel": 0.54
+    },
+    {
+      "actual": 106.7,
+      "predicted": 102.4,
+      "baseline": 89.5,
+      "trafficLevel": 0.18
+    },
+    {
+      "actual": 107.8,
+      "predicted": 108.2,
+      "baseline": 81.7,
+      "trafficLevel": 0.43
+    },
+    {
+      "actual": 94.2,
+      "predicted": 106.6,
+      "baseline": 93.1,
+      "trafficLevel": 0.19
+    },
+    {
+      "actual": 116.8,
+      "predicted": 121.6,
+      "baseline": 76.4,
+      "trafficLevel": 0.77
+    },
+    {
+      "actual": 11.0,
+      "predicted": 14.2,
+      "baseline": 6.8,
+      "trafficLevel": 0.81
+    },
+    {
+      "actual": 40.2,
+      "predicted": 48.0,
+      "baseline": 15.4,
+      "trafficLevel": 0.57
+    },
+    {
+      "actual": 29.8,
+      "predicted": 24.6,
+      "baseline": 12.6,
+      "trafficLevel": 0.47
+    },
+    {
+      "actual": 112.2,
+      "predicted": 120.9,
+      "baseline": 73.0,
+      "trafficLevel": 0.61
+    },
+    {
+      "actual": 22.9,
+      "predicted": 24.3,
+      "baseline": 17.3,
+      "trafficLevel": 0.66
+    },
+    {
+      "actual": 191.5,
+      "predicted": 168.5,
+      "baseline": 94.8,
+      "trafficLevel": 0.85
+    },
+    {
+      "actual": 50.1,
+      "predicted": 49.6,
+      "baseline": 35.7,
+      "trafficLevel": 0.43
+    },
+    {
+      "actual": 15.0,
+      "predicted": 16.3,
+      "baseline": 15.8,
+      "trafficLevel": 0.38
+    },
+    {
+      "actual": 154.4,
+      "predicted": 99.0,
+      "baseline": 41.9,
+      "trafficLevel": 0.91
+    },
+    {
+      "actual": 30.8,
+      "predicted": 33.2,
+      "baseline": 20.8,
+      "trafficLevel": 0.62
+    },
+    {
+      "actual": 17.5,
+      "predicted": 21.0,
+      "baseline": 14.6,
+      "trafficLevel": 0.34
+    },
+    {
+      "actual": 9.3,
+      "predicted": 11.2,
+      "baseline": 6.6,
+      "trafficLevel": 0.61
+    },
+    {
+      "actual": 53.6,
+      "predicted": 48.3,
+      "baseline": 39.5,
+      "trafficLevel": 0.29
+    },
+    {
+      "actual": 5.8,
+      "predicted": 6.6,
+      "baseline": 6.5,
+      "trafficLevel": 0.07
+    },
+    {
+      "actual": 59.7,
+      "predicted": 65.6,
+      "baseline": 57.5,
+      "trafficLevel": 0.16
+    },
+    {
+      "actual": 96.7,
+      "predicted": 98.3,
+      "baseline": 53.1,
+      "trafficLevel": 0.87
+    },
+    {
+      "actual": 32.4,
+      "predicted": 32.5,
+      "baseline": 25.6,
+      "trafficLevel": 0.3
+    },
+    {
+      "actual": 17.0,
+      "predicted": 19.1,
+      "baseline": 12.8,
+      "trafficLevel": 0.58
+    },
+    {
+      "actual": 15.8,
+      "predicted": 17.6,
+      "baseline": 16.8,
+      "trafficLevel": 0.04
+    },
+    {
+      "actual": 78.2,
+      "predicted": 85.9,
+      "baseline": 38.4,
+      "trafficLevel": 0.82
+    },
+    {
+      "actual": 50.5,
+      "predicted": 41.3,
+      "baseline": 29.6,
+      "trafficLevel": 0.35
+    },
+    {
+      "actual": 77.8,
+      "predicted": 83.5,
+      "baseline": 55.9,
+      "trafficLevel": 0.57
+    },
+    {
+      "actual": 17.1,
+      "predicted": 12.8,
+      "baseline": 9.8,
+      "trafficLevel": 0.41
+    },
+    {
+      "actual": 36.6,
+      "predicted": 35.0,
+      "baseline": 34.6,
+      "trafficLevel": 0.18
+    },
+    {
+      "actual": 58.2,
+      "predicted": 69.7,
+      "baseline": 23.7,
+      "trafficLevel": 0.81
+    },
+    {
+      "actual": 112.3,
+      "predicted": 114.6,
+      "baseline": 68.9,
+      "trafficLevel": 0.68
+    },
+    {
+      "actual": 37.4,
+      "predicted": 43.8,
+      "baseline": 22.2,
+      "trafficLevel": 0.79
+    },
+    {
+      "actual": 22.7,
+      "predicted": 28.9,
+      "baseline": 15.4,
+      "trafficLevel": 0.79
+    },
+    {
+      "actual": 6.3,
+      "predicted": 8.2,
+      "baseline": 6.6,
+      "trafficLevel": 0.15
+    },
+    {
+      "actual": 10.6,
+      "predicted": 12.7,
+      "baseline": 5.8,
+      "trafficLevel": 0.71
+    },
+    {
+      "actual": 58.7,
+      "predicted": 86.4,
+      "baseline": 26.2,
+      "trafficLevel": 0.72
+    },
+    {
+      "actual": 19.0,
+      "predicted": 18.0,
+      "baseline": 17.8,
+      "trafficLevel": 0.07
+    },
+    {
+      "actual": 64.3,
+      "predicted": 75.1,
+      "baseline": 56.4,
+      "trafficLevel": 0.5
+    },
+    {
+      "actual": 7.3,
+      "predicted": 8.0,
+      "baseline": 5.6,
+      "trafficLevel": 0.3
+    },
+    {
+      "actual": 14.0,
+      "predicted": 15.3,
+      "baseline": 11.9,
+      "trafficLevel": 0.48
+    },
+    {
+      "actual": 79.7,
+      "predicted": 77.4,
+      "baseline": 53.1,
+      "trafficLevel": 0.57
+    },
+    {
+      "actual": 10.8,
+      "predicted": 10.0,
+      "baseline": 6.7,
+      "trafficLevel": 0.26
+    },
+    {
+      "actual": 13.6,
+      "predicted": 17.1,
+      "baseline": 11.6,
+      "trafficLevel": 0.2
+    },
+    {
+      "actual": 55.1,
+      "predicted": 61.7,
+      "baseline": 34.5,
+      "trafficLevel": 0.75
+    },
+    {
+      "actual": 9.9,
+      "predicted": 11.6,
+      "baseline": 8.8,
+      "trafficLevel": 0.31
+    },
+    {
+      "actual": 20.9,
+      "predicted": 23.1,
+      "baseline": 17.9,
+      "trafficLevel": 0.26
+    },
+    {
+      "actual": 122.2,
+      "predicted": 118.0,
+      "baseline": 62.4,
+      "trafficLevel": 0.47
+    },
+    {
+      "actual": 91.6,
+      "predicted": 91.1,
+      "baseline": 60.6,
+      "trafficLevel": 0.51
+    },
+    {
+      "actual": 30.2,
+      "predicted": 31.4,
+      "baseline": 27.1,
+      "trafficLevel": 0.53
+    },
+    {
+      "actual": 19.5,
+      "predicted": 19.6,
+      "baseline": 13.9,
+      "trafficLevel": 0.48
+    },
+    {
+      "actual": 3.1,
+      "predicted": 4.2,
+      "baseline": 3.1,
+      "trafficLevel": 0.2
+    },
+    {
+      "actual": 52.1,
+      "predicted": 47.9,
+      "baseline": 38.2,
+      "trafficLevel": 0.23
+    },
+    {
+      "actual": 45.8,
+      "predicted": 54.3,
+      "baseline": 34.2,
+      "trafficLevel": 0.55
+    },
+    {
+      "actual": 106.5,
+      "predicted": 120.5,
+      "baseline": 40.5,
+      "trafficLevel": 0.75
+    },
+    {
+      "actual": 22.7,
+      "predicted": 25.9,
+      "baseline": 16.4,
+      "trafficLevel": 0.3
+    },
+    {
+      "actual": 72.9,
+      "predicted": 79.7,
+      "baseline": 37.5,
+      "trafficLevel": 0.44
+    }
+  ]
+}

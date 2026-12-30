@@ -1,0 +1,3621 @@
+{
+  "users": [],
+  "routeHistory": [],
+  "trafficData": [
+    {
+      "_id": "50ef33d6-1507-4640-9a2b-b76c53a93c86",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem-Bhimavaram Road, Tallamudunurupadu",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 61.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.65272,
+          "lng": 81.53659,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:23:03.342Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.74201,
+          "lng": 81.53583,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:23:03.342Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:23:03.362Z"
+    },
+    {
+      "_id": "6f2bbe6f-b466-4041-b9ee-bac61bde9538",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 58.7,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.6759,
+          "lng": 81.46737,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:17:09.059Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76036,
+          "lng": 81.42413,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:17:09.059Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:17:09.080Z"
+    },
+    {
+      "_id": "7ee862f9-6641-4fba-8805-876dd1a1383c",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 59,
+      "incidents": [
+        {
+          "id": "tt-1798665389274-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:16:29.274Z"
+        },
+        {
+          "id": "tt-1798665389274-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:16:29.274Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:17:04.139Z"
+    },
+    {
+      "_id": "9a3daed4-5b06-48b7-a0e6-0ef78b200397",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 59,
+      "incidents": [
+        {
+          "id": "tt-1798665389274-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:16:29.274Z"
+        },
+        {
+          "id": "tt-1798665389274-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:16:29.274Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:17:00.075Z"
+    },
+    {
+      "_id": "64bb7230-cfe1-438e-bab6-58b3fa42b415",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 59,
+      "incidents": [
+        {
+          "id": "tt-1798665389274-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:16:29.274Z"
+        },
+        {
+          "id": "tt-1798665389274-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:16:29.274Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:16:29.300Z"
+    },
+    {
+      "_id": "8007c4f6-9375-4c85-9d31-199526c0536e",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:10:59.064Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:10:59.064Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:10:59.088Z"
+    },
+    {
+      "_id": "29d614aa-7310-4d1f-942f-d5d29034be46",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67847,
+          "lng": 81.53478,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:07:14.361Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76858,
+          "lng": 81.53121,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T21:07:14.361Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:07:14.384Z"
+    },
+    {
+      "_id": "2aef0833-7caa-4d3e-ac46-7a08c8b39a6e",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 58.9,
+      "incidents": [
+        {
+          "id": "tt-1798664504355-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:01:44.355Z"
+        },
+        {
+          "id": "tt-1798664504355-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:01:44.355Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:02:19.175Z"
+    },
+    {
+      "_id": "47ce7927-5242-4e93-9aa1-e202253bc3f7",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 58.9,
+      "incidents": [
+        {
+          "id": "tt-1798664504355-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:01:44.355Z"
+        },
+        {
+          "id": "tt-1798664504355-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T21:01:44.355Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T21:01:44.372Z"
+    },
+    {
+      "_id": "c4d0d6b5-bdca-4b0b-8a09-b8c51f3bede4",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 47.2,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.69085,
+          "lng": 81.53234,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:16:03.555Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.7479,
+          "lng": 81.53387,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:16:03.555Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T19:16:03.573Z"
+    },
+    {
+      "_id": "a900ccc7-a039-40b4-9f60-ea81618901e3",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 27.1,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.69085,
+          "lng": 81.53234,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:53.884Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.7479,
+          "lng": 81.53387,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:53.884Z"
+        },
+        {
+          "id": "inc-bhimavaram-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.70133,
+          "lng": 81.56301,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T19:15:53.884Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T19:15:53.903Z"
+    },
+    {
+      "_id": "d7a69154-0758-4830-a022-2f817e2919c9",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 27.1,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.69085,
+          "lng": 81.53234,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:42.670Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.7479,
+          "lng": 81.53387,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:42.670Z"
+        },
+        {
+          "id": "inc-bhimavaram-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.70133,
+          "lng": 81.56301,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T19:15:42.670Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T19:15:42.694Z"
+    },
+    {
+      "_id": "f4b527c6-e5bb-47a7-ba66-e6a4a2d5ff7a",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 27.1,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.69085,
+          "lng": 81.53234,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:39.053Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.7479,
+          "lng": 81.53387,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:39.053Z"
+        },
+        {
+          "id": "inc-bhimavaram-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.70133,
+          "lng": 81.56301,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T19:15:39.053Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T19:15:39.073Z"
+    },
+    {
+      "_id": "f60b5e90-5d8e-4cc5-bc1b-a6ad97651157",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 27.1,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.69085,
+          "lng": 81.53234,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:33.513Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.7479,
+          "lng": 81.53387,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:33.513Z"
+        },
+        {
+          "id": "inc-bhimavaram-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.70133,
+          "lng": 81.56301,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T19:15:33.513Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T19:15:33.537Z"
+    },
+    {
+      "_id": "0c704949-e1c0-4886-9fcb-1e26965a4cc7",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 27.1,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.69085,
+          "lng": 81.53234,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:30.135Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.7479,
+          "lng": 81.53387,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T19:15:30.135Z"
+        },
+        {
+          "id": "inc-bhimavaram-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.70133,
+          "lng": 81.56301,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T19:15:30.135Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T19:15:30.160Z"
+    },
+    {
+      "_id": "e97c2123-bfb6-4281-9f3d-a259f2d94b0b",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro, Bengaluru -> Koramangala, Bengaluru",
+      "trafficLevel": 0.17,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 49,
+      "incidents": [
+        {
+          "id": "tt-1798657090090-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9316324549,
+          "lng": 77.5903562963,
+          "delayImpactMin": 11,
+          "description": "Closed (1st Cross Road → 10th Cross Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T18:58:10.090Z"
+        },
+        {
+          "id": "tt-1798657090090-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.932095083,
+          "lng": 77.5905923307,
+          "delayImpactMin": 11,
+          "description": "Closed (10th Cross Road → 1st Cross Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T18:58:10.090Z"
+        },
+        {
+          "id": "tt-1798657090090-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9131654334,
+          "lng": 77.5922620058,
+          "delayImpactMin": 11,
+          "description": "Closed (3rd A Cross Road → 2nd A Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T18:58:10.090Z"
+        },
+        {
+          "id": "tt-1798657090090-3",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.934455429,
+          "lng": 77.5911850989,
+          "delayImpactMin": 11,
+          "description": "Closed (3rd Main Road / 4th Main Road → 8th Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T18:58:10.090Z"
+        },
+        {
+          "id": "tt-1798657090090-4",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9344340256,
+          "lng": 77.5926965237,
+          "delayImpactMin": 11,
+          "description": "Closed (8th Main Road → 3rd Main Road / 4th Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T18:58:10.090Z"
+        },
+        {
+          "id": "tt-1798657090090-5",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9637465144,
+          "lng": 77.5939933717,
+          "delayImpactMin": 11,
+          "description": "Closed (Mission Road → 12th A Cross Road Sampangi Ram Nagar)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T18:58:10.090Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T18:58:13.199Z"
+    },
+    {
+      "_id": "607d6c0d-0c47-4b68-87a5-eda8bb070d76",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.11,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.3,
+      "incidents": [
+        {
+          "id": "tt-1798653334846-0",
+          "routeId": "route-1",
+          "type": "congestion",
+          "title": "Slow traffic",
+          "severity": "LOW",
+          "lat": 16.8398980026,
+          "lng": 81.511079348,
+          "delayImpactMin": 3,
+          "description": "Slow traffic (Tadepalle → Badampudi)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:55:34.846Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:55:35.377Z"
+    },
+    {
+      "_id": "f42476b6-28f2-4414-b380-4be51cdc6bcc",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.75587,
+          "lng": 81.53218,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:31.826Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.82024,
+          "lng": 81.53141,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:31.826Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:51:31.856Z"
+    },
+    {
+      "_id": "1d069ed3-a066-4526-a8e5-d90daccda490",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.75587,
+          "lng": 81.53218,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:19.564Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.82024,
+          "lng": 81.53141,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:19.564Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:51:19.595Z"
+    },
+    {
+      "_id": "2c780299-fb22-436f-8e27-44528c64a27d",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.75587,
+          "lng": 81.53218,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:16.591Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.82024,
+          "lng": 81.53141,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:16.592Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:51:16.625Z"
+    },
+    {
+      "_id": "62183baf-e90f-4c31-b841-4988c827d707",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.75587,
+          "lng": 81.53218,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:15.316Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.82024,
+          "lng": 81.53141,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:15.316Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:51:15.345Z"
+    },
+    {
+      "_id": "2cb6512c-aa1a-49a3-911b-b51b74b8d0d5",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.75587,
+          "lng": 81.53218,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:10.086Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.82024,
+          "lng": 81.53141,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:51:10.086Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:51:10.118Z"
+    },
+    {
+      "_id": "459f7420-9d2f-4441-befc-0ee4864e5a41",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.4,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.75587,
+          "lng": 81.53218,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:50:43.479Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.82024,
+          "lng": 81.53141,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:50:43.479Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:50:43.521Z"
+    },
+    {
+      "_id": "ffe4c100-dffb-4afc-af84-e052f0650f55",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepalligudem Mandal, Andhra Pradesh",
+      "trafficLevel": 0.11,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 53.4,
+      "incidents": [
+        {
+          "id": "tt-1798653032137-0",
+          "routeId": "route-1",
+          "type": "congestion",
+          "title": "Slow traffic",
+          "severity": "LOW",
+          "lat": 16.8398980026,
+          "lng": 81.511079348,
+          "delayImpactMin": 3,
+          "description": "Slow traffic (Tadepalle → Badampudi)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:50:32.137Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:50:32.500Z"
+    },
+    {
+      "_id": "0c04dc7a-cee1-41ef-b813-8a52674673d2",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 63.6,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67488,
+          "lng": 81.4677,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:46:45.941Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76036,
+          "lng": 81.42413,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:46:45.941Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:46:45.977Z"
+    },
+    {
+      "_id": "66e16f98-6fb9-4e06-81f7-fd50c518c5c3",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.11,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 63.6,
+      "incidents": [
+        {
+          "id": "tt-1798652789047-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        },
+        {
+          "id": "tt-1798652789047-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:46:44.301Z"
+    },
+    {
+      "_id": "29ab40a1-6821-40c1-aaed-d919ba4c5d43",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.11,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 63.6,
+      "incidents": [
+        {
+          "id": "tt-1798652789047-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        },
+        {
+          "id": "tt-1798652789047-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:46:38.036Z"
+    },
+    {
+      "_id": "7edae023-6ab4-4fef-b397-db42f7df9957",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.11,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 63.6,
+      "incidents": [
+        {
+          "id": "tt-1798652789047-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        },
+        {
+          "id": "tt-1798652789047-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:46:34.285Z"
+    },
+    {
+      "_id": "c5dd8783-c63b-43a9-90ca-4953be5dc4da",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Bhimadole, Andhra Pradesh",
+      "trafficLevel": 0.11,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 63.6,
+      "incidents": [
+        {
+          "id": "tt-1798652789047-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        },
+        {
+          "id": "tt-1798652789047-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:46:29.047Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:46:29.582Z"
+    },
+    {
+      "_id": "99e84e9e-0634-4f67-901e-c6d629893a7b",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:28.619Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:28.619Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:45:28.644Z"
+    },
+    {
+      "_id": "a2608bee-b927-4ef0-8b85-89bd5d5c80c7",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:25.755Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:25.755Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:45:25.780Z"
+    },
+    {
+      "_id": "41aed17d-7017-40d5-ab11-5fbec47e40e4",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:17.652Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:17.652Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:45:17.684Z"
+    },
+    {
+      "_id": "db0df8fb-b9fc-4b4a-9ce1-b5b359912b1a",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.5,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:02.972Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:02.972Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:45:02.996Z"
+    },
+    {
+      "_id": "86824a12-1021-444a-9c29-346a8469a01d",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.7,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:01.960Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:45:01.960Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:45:01.984Z"
+    },
+    {
+      "_id": "af539119-0380-4adf-b7c1-1dc71c95189e",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.7,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:44:01.825Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:44:01.825Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:44:01.852Z"
+    },
+    {
+      "_id": "678d6619-2361-4930-9d3f-cf24d260d31f",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.7,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:41:54.845Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:41:54.845Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:41:54.873Z"
+    },
+    {
+      "_id": "4f48c7ad-8bea-4a9e-9d6c-d3e12db7f5cf",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.7,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:40:47.422Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:40:47.422Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:40:47.448Z"
+    },
+    {
+      "_id": "ce50de82-2505-44e2-90c9-b7fae6684134",
+      "city": "Bhimavaram",
+      "corridorKey": "VIT Block A, Bhimavaram -> Tadepallegudem, Andhra Pradesh",
+      "trafficLevel": 0.21,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 60.7,
+      "incidents": [
+        {
+          "id": "inc-bhimavaram-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.67813,
+          "lng": 81.53479,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:40:03.070Z"
+        },
+        {
+          "id": "inc-bhimavaram-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76794,
+          "lng": 81.5316,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:40:03.070Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:40:03.100Z"
+    },
+    {
+      "_id": "f9e98900-49c4-46d8-b05f-661adb143d43",
+      "city": "Tadepalligudem",
+      "corridorKey": "Tadepalligudem Station -> Sri Vasavi Engineering College",
+      "trafficLevel": 0.58,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 29.8,
+      "incidents": [
+        {
+          "id": "inc-tadepalligudem-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.84265,
+          "lng": 81.49627,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.409Z"
+        },
+        {
+          "id": "inc-tadepalligudem-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84741,
+          "lng": 81.49558,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.409Z"
+        },
+        {
+          "id": "inc-tadepalligudem-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.83953,
+          "lng": 81.51527,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:35:09.409Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:35:09.525Z"
+    },
+    {
+      "_id": "86377d31-b646-4d8f-a8b1-fc15c10fe714",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar, Bengaluru -> Koramangala, Bengaluru",
+      "trafficLevel": 0.91,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 22.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.96852,
+          "lng": 77.6145,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.406Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.95242,
+          "lng": 77.62022,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.406Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.95709,
+          "lng": 77.62595,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:35:09.406Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:35:09.501Z"
+    },
+    {
+      "_id": "75ae627d-643d-456c-83a4-f9cfcb5c3fe1",
+      "city": "Hyderabad",
+      "corridorKey": "Secunderabad Station -> HITEC City, Hyderabad",
+      "trafficLevel": 0.86,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 19.9,
+      "incidents": [
+        {
+          "id": "inc-hyderabad-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 17.43699,
+          "lng": 78.44571,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.403Z"
+        },
+        {
+          "id": "inc-hyderabad-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 17.45397,
+          "lng": 78.41853,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.403Z"
+        },
+        {
+          "id": "inc-hyderabad-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 17.45976,
+          "lng": 78.43778,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:35:09.403Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:35:09.479Z"
+    },
+    {
+      "_id": "99eef780-fdb6-4d4d-a217-54993a8d4e31",
+      "city": "Tanuku",
+      "corridorKey": "Tanuku Town -> Pedatadepalli",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 30.8,
+      "incidents": [
+        {
+          "id": "inc-tanuku-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.8092,
+          "lng": 81.55158,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.397Z"
+        },
+        {
+          "id": "inc-tanuku-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84041,
+          "lng": 81.49851,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:35:09.397Z"
+        },
+        {
+          "id": "inc-tanuku-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.83397,
+          "lng": 81.59462,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:35:09.397Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:35:09.433Z"
+    },
+    {
+      "_id": "9a6eecc4-90bd-4730-b9c8-1a3adb8d3ee9",
+      "city": "Tanuku",
+      "corridorKey": "Tanuku Town -> Pedatadepalli",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 30.8,
+      "incidents": [
+        {
+          "id": "inc-tanuku-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.8092,
+          "lng": 81.55158,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.487Z"
+        },
+        {
+          "id": "inc-tanuku-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84041,
+          "lng": 81.49851,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.487Z"
+        },
+        {
+          "id": "inc-tanuku-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.83397,
+          "lng": 81.59462,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:34:43.487Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:34:43.537Z"
+    },
+    {
+      "_id": "7401f163-4c31-4476-b15e-8bb86b9d00af",
+      "city": "Hyderabad",
+      "corridorKey": "Secunderabad Station -> HITEC City, Hyderabad",
+      "trafficLevel": 0.86,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 19.9,
+      "incidents": [
+        {
+          "id": "inc-hyderabad-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 17.43699,
+          "lng": 78.44571,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.245Z"
+        },
+        {
+          "id": "inc-hyderabad-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 17.45397,
+          "lng": 78.41853,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.245Z"
+        },
+        {
+          "id": "inc-hyderabad-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 17.45976,
+          "lng": 78.43778,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:34:43.245Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:34:43.360Z"
+    },
+    {
+      "_id": "17ad1ffd-54b7-4b70-b2c9-d65bf58fcd9b",
+      "city": "Tadepalligudem",
+      "corridorKey": "Tadepalligudem Station -> Sri Vasavi Engineering College",
+      "trafficLevel": 0.58,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 29.8,
+      "incidents": [
+        {
+          "id": "inc-tadepalligudem-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.84265,
+          "lng": 81.49627,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.242Z"
+        },
+        {
+          "id": "inc-tadepalligudem-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84741,
+          "lng": 81.49558,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.242Z"
+        },
+        {
+          "id": "inc-tadepalligudem-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.83953,
+          "lng": 81.51527,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:34:43.242Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:34:43.341Z"
+    },
+    {
+      "_id": "c9f7d603-5c77-4f9b-a16c-da42a45b7e81",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar, Bengaluru -> Koramangala, Bengaluru",
+      "trafficLevel": 0.91,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 22.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.96852,
+          "lng": 77.6145,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.238Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.95242,
+          "lng": 77.62022,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "tomtom",
+          "timestamp": "2026-12-30T17:34:43.239Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.95709,
+          "lng": 77.62595,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T17:34:43.239Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:34:43.281Z"
+    },
+    {
+      "_id": "96e4b038-655d-4071-baaf-5ef36671c5e0",
+      "city": "Maruteru",
+      "corridorKey": "Marteru, Maruteru -> Bhimadolu, Bhimadole",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 73.7,
+      "incidents": [
+        {
+          "id": "tt-1798650669257-0",
+          "routeId": "route-1",
+          "type": "congestion",
+          "title": "Slow traffic",
+          "severity": "LOW",
+          "lat": 16.8076444445,
+          "lng": 81.2611108788,
+          "delayImpactMin": 3,
+          "description": "Slow traffic (Bheemadole → Surappagudem)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:11:09.257Z"
+        },
+        {
+          "id": "tt-1798650669257-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:11:09.257Z"
+        },
+        {
+          "id": "tt-1798650669257-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:11:09.257Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:12:04.541Z"
+    },
+    {
+      "_id": "10de1c57-a9ad-4844-9683-9b6606f70adb",
+      "city": "Maruteru",
+      "corridorKey": "Marteru, Maruteru -> Bhimadolu, Bhimadole",
+      "trafficLevel": 0.1,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 73.7,
+      "incidents": [
+        {
+          "id": "tt-1798650669257-0",
+          "routeId": "route-1",
+          "type": "congestion",
+          "title": "Slow traffic",
+          "severity": "LOW",
+          "lat": 16.8076444445,
+          "lng": 81.2611108788,
+          "delayImpactMin": 3,
+          "description": "Slow traffic (Bheemadole → Surappagudem)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:11:09.257Z"
+        },
+        {
+          "id": "tt-1798650669257-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.7089726742,
+          "lng": 81.4500885972,
+          "delayImpactMin": 11,
+          "description": "Closed (Chinakapavaram Main Road → Mandalaparru)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:11:09.257Z"
+        },
+        {
+          "id": "tt-1798650669257-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 16.718544136,
+          "lng": 81.4394134054,
+          "delayImpactMin": 11,
+          "description": "Closed (Mandalaparru → Chinakapavaram Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:11:09.257Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:11:10.256Z"
+    },
+    {
+      "_id": "0848ba0b-d851-471e-8d65-d2e520b079be",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar, Bengaluru -> Electronic City, Bengaluru",
+      "trafficLevel": 0.3,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 47.6,
+      "incidents": [
+        {
+          "id": "tt-1798650098703-0",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9628506989,
+          "lng": 77.6030471683,
+          "delayImpactMin": 11,
+          "description": "Closed (Prime Street → Kingston Street)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:01:38.703Z"
+        },
+        {
+          "id": "tt-1798650098703-1",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9630143098,
+          "lng": 77.602171427,
+          "delayImpactMin": 11,
+          "description": "Closed (Kingston Street → Prime Street)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:01:38.703Z"
+        },
+        {
+          "id": "tt-1798650098703-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.950194664,
+          "lng": 77.6033757389,
+          "delayImpactMin": 11,
+          "description": "Closed (Bannerghatta Main Road / 1st Main Road → 1st Cross Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:01:38.703Z"
+        },
+        {
+          "id": "tt-1798650098703-3",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Closed",
+          "severity": "HIGH",
+          "lat": 12.9501383815,
+          "lng": 77.6027373731,
+          "delayImpactMin": 11,
+          "description": "Closed (1st Cross Road → Bannerghatta Main Road / 1st Main Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:01:38.703Z"
+        },
+        {
+          "id": "tt-1798650098703-4",
+          "routeId": "route-1",
+          "type": "congestion",
+          "title": "Stationary traffic",
+          "severity": "HIGH",
+          "lat": 12.9901609603,
+          "lng": 77.6047275722,
+          "delayImpactMin": 11,
+          "description": "Stationary traffic (Cock Burn Road → Dhanakoti Lane)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:01:38.703Z"
+        },
+        {
+          "id": "tt-1798650098703-5",
+          "routeId": "route-1",
+          "type": "congestion",
+          "title": "Slow traffic",
+          "severity": "LOW",
+          "lat": 12.9743264823,
+          "lng": 77.6077168942,
+          "delayImpactMin": 3,
+          "description": "Slow traffic (Mahatma Gandhi Road / K Kamaraja Road → Residency Road)",
+          "source": "tomtom_live",
+          "timestamp": "2026-12-30T17:01:38.703Z"
+        }
+      ],
+      "source": "tomtom",
+      "createdAt": "2026-12-30T17:01:38.979Z"
+    },
+    {
+      "_id": "d1d862e0-1659-47bb-8193-3a6f6e32927a",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 33.2,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:58:10.502Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:58:10.502Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6984,
+          "lng": 81.55825,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:58:10.502Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:58:10.521Z"
+    },
+    {
+      "_id": "cb011857-c7f3-4b33-8f61-042ef7df6082",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 33.2,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:55:54.296Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:55:54.296Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6984,
+          "lng": 81.55825,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:55:54.296Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:55:54.356Z"
+    },
+    {
+      "_id": "9e902220-f3d6-40fd-a1b5-5cc4999cae7f",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 33.2,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:32:58.787Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:32:58.787Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6984,
+          "lng": 81.55825,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:32:58.787Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:32:58.806Z"
+    },
+    {
+      "_id": "dfbeb2ef-1944-4d05-9fc7-4496714394c8",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 33.2,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:32:15.761Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:32:15.761Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6984,
+          "lng": 81.55825,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:32:15.761Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:32:15.787Z"
+    },
+    {
+      "_id": "d0fa5e59-8b94-4b55-9665-2f21e1eb8f55",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.6,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 33.2,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:32:11.629Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:32:11.629Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6984,
+          "lng": 81.55825,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:32:11.629Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:32:11.656Z"
+    },
+    {
+      "_id": "fcce61c5-eea1-42f3-801c-fb8606db2d78",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.94,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 27.3,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:14:57.198Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:14:57.198Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6982,
+          "lng": 81.57091,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:14:57.198Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:14:57.218Z"
+    },
+    {
+      "_id": "1291f613-ee33-40fa-8363-5a8d35fc3aba",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.94,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 27.3,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:12:08.666Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:12:08.666Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6982,
+          "lng": 81.57091,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:12:08.666Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:12:08.683Z"
+    },
+    {
+      "_id": "6be9bffe-e313-4895-ac22-361dceb0a870",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.94,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 27.3,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:11:14.704Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:11:14.705Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6982,
+          "lng": 81.57091,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:11:14.705Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:11:14.728Z"
+    },
+    {
+      "_id": "5c72db65-723b-4b79-b7ec-632c0cb4d16f",
+      "city": "Kalla",
+      "corridorKey": "Vishnupur, Kalla -> Tadepalligudem, Tadepallegudem",
+      "trafficLevel": 0.94,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 27.3,
+      "incidents": [
+        {
+          "id": "inc-kalla-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.67718,
+          "lng": 81.53486,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:11:13.403Z"
+        },
+        {
+          "id": "inc-kalla-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.76671,
+          "lng": 81.53181,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:11:13.403Z"
+        },
+        {
+          "id": "inc-kalla-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.6982,
+          "lng": 81.57091,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:11:13.403Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:11:13.439Z"
+    },
+    {
+      "_id": "36fba295-f379-4d04-a7af-b16552a9c600",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:02:05.617Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:02:05.617Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:02:05.617Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:02:05.644Z"
+    },
+    {
+      "_id": "54e58b01-d7cb-44a4-8fe4-549c4b502778",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:01:57.344Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:01:57.344Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:01:57.344Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:01:57.360Z"
+    },
+    {
+      "_id": "6d6ba4ac-e7bc-4877-8c1b-38997b521f28",
+      "city": "Chennai",
+      "corridorKey": "Guindy Kathipara Junction -> OMR Sholinganallur IT Park",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.7,
+      "incidents": [
+        {
+          "id": "inc-chennai-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.98096,
+          "lng": 80.24736,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:00:33.121Z"
+        },
+        {
+          "id": "inc-chennai-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.94893,
+          "lng": 80.24084,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:00:33.121Z"
+        },
+        {
+          "id": "inc-chennai-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.93734,
+          "lng": 80.18229,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T16:00:33.121Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:00:33.144Z"
+    },
+    {
+      "_id": "172c5446-e6e1-40c2-8b31-d03c7524da05",
+      "city": "Chennai",
+      "corridorKey": "Guindy Kathipara Junction -> OMR Sholinganallur IT Park",
+      "trafficLevel": 0.45,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 48.7,
+      "incidents": [
+        {
+          "id": "inc-chennai-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 12.98096,
+          "lng": 80.24736,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:00:20.844Z"
+        },
+        {
+          "id": "inc-chennai-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.94893,
+          "lng": 80.24084,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:00:20.844Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:00:20.866Z"
+    },
+    {
+      "_id": "bab130c4-5b2a-433b-8e17-e5d090c424b0",
+      "city": "Chennai",
+      "corridorKey": "Guindy Kathipara Junction -> OMR Sholinganallur IT Park",
+      "trafficLevel": 0.45,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 48.7,
+      "incidents": [
+        {
+          "id": "inc-chennai-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 12.98096,
+          "lng": 80.24736,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:00:17.451Z"
+        },
+        {
+          "id": "inc-chennai-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.94893,
+          "lng": 80.24084,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T16:00:17.451Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T16:00:17.473Z"
+    },
+    {
+      "_id": "6eb7c503-ffa8-4a1d-8a3c-e4e66d010325",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.5,
+      "congestionLabel": "Moderate",
+      "averageSpeedKmh": 46.5,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:53:28.859Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:53:28.859Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:53:28.880Z"
+    },
+    {
+      "_id": "980c35d7-bacb-4a1b-a78a-40721ebd7ba7",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:52:07.950Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:52:07.950Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:52:07.950Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:52:07.980Z"
+    },
+    {
+      "_id": "b6c59fc1-3b79-46f1-a734-411d47726657",
+      "city": "Hyderabad",
+      "corridorKey": "Secunderabad Railway Station -> HITEC City Cyber Towers",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 19,
+      "incidents": [
+        {
+          "id": "inc-hyderabad-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 17.43699,
+          "lng": 78.44571,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:52:06.219Z"
+        },
+        {
+          "id": "inc-hyderabad-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 17.45397,
+          "lng": 78.41853,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:52:06.219Z"
+        },
+        {
+          "id": "inc-hyderabad-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 17.46599,
+          "lng": 78.43861,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:52:06.219Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:52:06.241Z"
+    },
+    {
+      "_id": "fe3afc82-390a-401a-adc3-fc401dab993f",
+      "city": "Tadepalligudem",
+      "corridorKey": "Tadepalligudem Railway Station -> Sri Vasavi Engineering College",
+      "trafficLevel": 0.92,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 24.6,
+      "incidents": [
+        {
+          "id": "inc-tadepalligudem-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.84265,
+          "lng": 81.49627,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:52:04.584Z"
+        },
+        {
+          "id": "inc-tadepalligudem-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84741,
+          "lng": 81.49558,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:52:04.584Z"
+        },
+        {
+          "id": "inc-tadepalligudem-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.8412,
+          "lng": 81.51752,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:52:04.584Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:52:04.602Z"
+    },
+    {
+      "_id": "73daccb8-5df4-4cb1-b0ae-32f727a9686b",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:59.163Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:59.163Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:59.163Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:59.180Z"
+    },
+    {
+      "_id": "476e7a2e-001f-4858-a8ab-c2f9115589b9",
+      "city": "Chennai",
+      "corridorKey": "Guindy Kathipara Junction -> OMR Sholinganallur IT Park",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.7,
+      "incidents": [
+        {
+          "id": "inc-chennai-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.98096,
+          "lng": 80.24736,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:39.667Z"
+        },
+        {
+          "id": "inc-chennai-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.94893,
+          "lng": 80.24084,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:39.667Z"
+        },
+        {
+          "id": "inc-chennai-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.93734,
+          "lng": 80.18229,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:39.667Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:39.694Z"
+    },
+    {
+      "_id": "efc50ba4-c0da-4b2e-8ee6-c996a0d38bb1",
+      "city": "Tadepalligudem",
+      "corridorKey": "Tadepalligudem Railway Station -> Sri Vasavi Engineering College",
+      "trafficLevel": 0.92,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 24.6,
+      "incidents": [
+        {
+          "id": "inc-tadepalligudem-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.84265,
+          "lng": 81.49627,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:38.199Z"
+        },
+        {
+          "id": "inc-tadepalligudem-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84741,
+          "lng": 81.49558,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:38.199Z"
+        },
+        {
+          "id": "inc-tadepalligudem-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.8412,
+          "lng": 81.51752,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:38.199Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:38.227Z"
+    },
+    {
+      "_id": "7a387242-2761-48ad-b18d-bbaaa8db81d8",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:36.658Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:36.658Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:36.658Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:36.683Z"
+    },
+    {
+      "_id": "7b25df02-180f-43e0-8198-83d473eaca61",
+      "city": "Hyderabad",
+      "corridorKey": "Secunderabad Railway Station -> HITEC City Cyber Towers",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 19,
+      "incidents": [
+        {
+          "id": "inc-hyderabad-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 17.43699,
+          "lng": 78.44571,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:35.254Z"
+        },
+        {
+          "id": "inc-hyderabad-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 17.45397,
+          "lng": 78.41853,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:35.254Z"
+        },
+        {
+          "id": "inc-hyderabad-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 17.46599,
+          "lng": 78.43861,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:35.254Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:35.286Z"
+    },
+    {
+      "_id": "ae05c6c1-7bc7-4bc9-9f0a-67fda65c5319",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:33.282Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:33.282Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:33.282Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:33.312Z"
+    },
+    {
+      "_id": "3968a8e3-10b3-4af3-905b-71b4e94f61d1",
+      "city": "Tadepalligudem",
+      "corridorKey": "Tadepalligudem Railway Station -> Sri Vasavi Engineering College",
+      "trafficLevel": 0.92,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 24.6,
+      "incidents": [
+        {
+          "id": "inc-tadepalligudem-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 16.84265,
+          "lng": 81.49627,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:32.741Z"
+        },
+        {
+          "id": "inc-tadepalligudem-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84741,
+          "lng": 81.49558,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:32.741Z"
+        },
+        {
+          "id": "inc-tadepalligudem-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 16.8412,
+          "lng": 81.51752,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:32.741Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:32.779Z"
+    },
+    {
+      "_id": "2a324180-3e27-4421-8629-cb48ccf058fe",
+      "city": "Chennai",
+      "corridorKey": "Guindy Kathipara Junction -> OMR Sholinganallur IT Park",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.7,
+      "incidents": [
+        {
+          "id": "inc-chennai-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.98096,
+          "lng": 80.24736,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:30.719Z"
+        },
+        {
+          "id": "inc-chennai-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.94893,
+          "lng": 80.24084,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:51:30.719Z"
+        },
+        {
+          "id": "inc-chennai-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.93734,
+          "lng": 80.18229,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:51:30.719Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:51:30.743Z"
+    },
+    {
+      "_id": "0dd32046-9628-4c10-b20d-1db5e242390b",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:50:11.251Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:50:11.251Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:50:11.251Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:50:11.368Z"
+    },
+    {
+      "_id": "66e3aaa8-7648-42fe-9154-7e13390e9a20",
+      "city": "Tadepalligudem",
+      "corridorKey": "Tadepalligudem Railway Station -> Sri Vasavi Engineering College",
+      "trafficLevel": 0.46,
+      "congestionLabel": "Light",
+      "averageSpeedKmh": 54.7,
+      "incidents": [
+        {
+          "id": "inc-tadepalligudem-1",
+          "routeId": "route-1",
+          "type": "accident",
+          "title": "Multi-Vehicle Fender Bender",
+          "severity": "HIGH",
+          "lat": 16.84265,
+          "lng": 81.49627,
+          "delayImpactMin": 11,
+          "description": "One lane partially blocked near junction; clearance ETA ~25 min.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:05:52.458Z"
+        },
+        {
+          "id": "inc-tadepalligudem-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 16.84741,
+          "lng": 81.49558,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:05:52.458Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:05:52.490Z"
+    },
+    {
+      "_id": "7de20e8d-38f9-463b-8371-a8fd5dd99e65",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:05:49.599Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:05:49.599Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:05:49.599Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:05:49.652Z"
+    },
+    {
+      "_id": "5fb7f1f2-e8ff-4883-afeb-bffc3b48ec2c",
+      "city": "Bengaluru",
+      "corridorKey": "Indiranagar Metro -> Electronic City Phase 1",
+      "trafficLevel": 0.98,
+      "congestionLabel": "Heavy",
+      "averageSpeedKmh": 21.9,
+      "incidents": [
+        {
+          "id": "inc-bengaluru-1",
+          "routeId": "route-1",
+          "type": "waterlogging",
+          "title": "Surface Waterlogging Reported",
+          "severity": "MODERATE",
+          "lat": 12.94569,
+          "lng": 77.61888,
+          "delayImpactMin": 8,
+          "description": "Slow-moving traffic through low-lying stretch due to active rain.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:02:58.579Z"
+        },
+        {
+          "id": "inc-bengaluru-2",
+          "routeId": "route-1",
+          "type": "road_closure",
+          "title": "Lane Restriction / Utility Work",
+          "severity": "MODERATE",
+          "lat": 12.91058,
+          "lng": 77.62681,
+          "delayImpactMin": 6,
+          "description": "Temporary barricades narrowing carriageway on direct corridor.",
+          "source": "routesense_live_model",
+          "timestamp": "2026-12-30T15:02:58.579Z"
+        },
+        {
+          "id": "inc-bengaluru-3",
+          "routeId": "route-2",
+          "type": "weather_advisory",
+          "title": "Reduced Visibility Advisory",
+          "severity": "LOW",
+          "lat": 12.90226,
+          "lng": 77.62624,
+          "delayImpactMin": 2,
+          "description": "Maintain safe following distance along arterial bypass.",
+          "source": "open-meteo_advisory",
+          "timestamp": "2026-12-30T15:02:58.579Z"
+        }
+      ],
+      "source": "routesense_live_model",
+      "createdAt": "2026-12-30T15:02:58.655Z"
+    }
+  ],
+  "weatherData": [],
+  "predictionRecords": []
+}
